@@ -1,5 +1,7 @@
 <p align="center"><a href="https://yuyoi.github.io/"><img src="https://yuyoi.github.io/img/rosetta-os-banner.png" width="100%" alt="Rosetta OS, new firmware for old gear: pixel art of the Hex Girl in a dragon hoodie"></a></p>
 
+<p align="center"><a href="https://www.facebook.com/profile.php?id=61598448387037"><img src="https://img.shields.io/badge/Facebook-follow%20Rosetta%20OS-0866FF?logo=facebook&logoColor=white" alt="Follow Rosetta OS on Facebook"></a></p>
+
 <p align="center"><img src="assets/rosetta_boot.gif" width="560" alt="Rosetta OS boot animation"></p>
 
 # Casio SK-1 Rosetta OS: the Casio SK-1 mod (custom sample ROM + SK-1 Studio)
